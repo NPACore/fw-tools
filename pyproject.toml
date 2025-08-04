@@ -1,0 +1,7 @@
+[project]
+name = "fw-tools"
+version = "0.1.0"
+description = "Utilities for working with flywheel.io"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = ["flywheel-sdk"]
